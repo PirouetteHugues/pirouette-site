@@ -907,7 +907,7 @@ body :not(.section-title):not(.carte__cat-title){font-size:1.125rem!important}
 .evenements__photos img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:4px}
 @media(max-width:700px){.evenements__photos{grid-template-columns:1fr 1fr}}
 /* RESERVER FOND BLANC : section « À table. » sur fond blanc */
-.reserver{background:#fff!important}
+.reserver{background:#FFF1E1!important}
 .reserver__pattern,.reserver__overlay{display:none!important}
 .reserver .section-title--light{color:#B3191B!important}
 .reserver .section-sub--light,.reserver__note{color:#22130E!important}
@@ -923,3 +923,16 @@ body :not(.section-title):not(.carte__cat-title){font-size:1.125rem!important}
 @media(max-width:800px){.infos__wrap{grid-template-columns:1fr}.infos__photo{aspect-ratio:4/3;max-height:420px}.infos__wrap .infos__grid{grid-template-columns:1fr}}
 /* FORMULES NOMS ROUGES */
 .formule-card__name{color:#B3191B!important}
+/* BEIGE PIROUETTE UNIQUE (charte Belle #FFF1E1) */
+:root{--creme:#FFF1E1;--beige:#FFF1E1;--sable:#FFF1E1}
+body,.concept,.producteurs,.carte,.epicerie,.evenements,.infos,.reserver,.film{background:#FFF1E1!important}
+.carte__grid{background:rgba(34,19,14,.16)!important}
+.pizza-card,.formule-card{background:#FFF1E1!important}
+.formule-card{border:1px solid rgba(34,19,14,.16)!important}
+.pizza-card:hover{background:#FFF1E1!important}
+.carte__cat-note{border-top-color:rgba(34,19,14,.16)!important}
+.horaire__detail,.epicerie__lieu,.carte__saison-badge{background:rgba(179,25,27,.07)!important}
+/* PROD+FOOTER BASELINE (marron charte #22130E) */
+.prod-card,.footer{background:#22130E!important}
+/* GRILLE PRODUCTEURS : pas de case grise vide */
+.producteurs__grid{background:transparent!important;border:0!important;gap:2px!important}
