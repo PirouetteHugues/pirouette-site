@@ -34,11 +34,7 @@
   </script>
 
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" /></noscript>
+  <noscript></noscript>
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
   <link rel="icon" type="image/png" sizes="200x200" href="assets/favicon-200.png" />
   <link rel="apple-touch-icon" href="assets/favicon-200.png" />
@@ -144,19 +140,7 @@
   </section>
 
   <!-- LIEU — galerie photos restaurant -->
-  <section class="lieu">
-    <div class="lieu__grid">
-      <div class="lieu__item lieu__item--tall">
-        <picture><source srcset="assets/lieu-facade.webp" type="image/webp"><img src="assets/lieu-facade.webp" alt="Façade Pirouette — terrasse Place Royale, Nantes" class="lieu__img" loading="lazy" style="object-position: center top" /></picture>
-      </div>
-      <div class="lieu__item">
-        <picture><source srcset="assets/lieu-interieur.webp" type="image/webp"><img src="assets/lieu-interieur.webp" alt="Salle Pirouette — vue intérieure" class="lieu__img" loading="lazy" /></picture>
-      </div>
-      <div class="lieu__item">
-        <picture><source srcset="assets/lieu-cocktail.webp" type="image/webp"><img src="assets/lieu-cocktail.webp" alt="Cocktail Pirouette devant le néon" class="lieu__img" loading="lazy" /></picture>
-      </div>
-    </div>
-  </section>
+  <section class="lieu film"><div class="film__track"><figure class="film__i"><img src="assets/bandeau-1.webp" alt="La façade et la terrasse"></figure><figure class="film__i"><img src="assets/bandeau-2.webp" alt="Le néon Pirouette"></figure><figure class="film__i"><img src="assets/bandeau-3.webp" alt="La salle" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-4.webp" alt="Une table de pizzas" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-5.webp" alt="Dégustation de pizza entre amis" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-6.webp" alt="La terrasse" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-7.webp" alt="Ce qui a du sens" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-8.webp" alt="La vitrine néon" loading="lazy"></figure></div><button class="film__b film__p" aria-label="Précédent">‹</button><button class="film__b film__n" aria-label="Suivant">›</button></section>
 
   <!-- TRANSITION — bande pattern fixe -->
   <div class="section-transition section-transition--rect" data-pattern></div>
@@ -173,7 +157,7 @@
         <!-- Cédric — Ferme des 7 Chemins -->
         <div class="prod-card">
           <div class="prod-card__photo">
-            <picture><source srcset="assets/photo-cedric.webp" type="image/webp"><img src="assets/photo-cedric.jpg" alt="Ferme des 7 Chemins" class="prod-card__portrait"  loading="lazy" /></picture>
+            <picture><source srcset="assets/groupe-restaurant-paysage.webp" type="image/webp"><img src="assets/groupe-restaurant-paysage.webp" alt="Ferme des 7 Chemins" class="prod-card__portrait" style="object-position:40% 55%"  loading="lazy" /></picture>
           </div>
           <div class="prod-card__body">
             <div class="prod-card__tag">Fromage · Plessé · 44</div>
@@ -185,7 +169,7 @@
         <!-- Martin — Ferme du Bois Suzin -->
         <div class="prod-card">
           <div class="prod-card__photo">
-            <picture><source srcset="assets/photo-martin.webp" type="image/webp"><img src="assets/photo-martin.jpg" alt="Martin Briand" class="prod-card__portrait"  loading="lazy" /></picture>
+            <picture><source srcset="assets/photo-martin.webp" type="image/webp"><img src="assets/photo-martin.jpg" alt="Martin Briand" class="prod-card__portrait" style="object-position:50% 10%"  loading="lazy" /></picture>
           </div>
           <div class="prod-card__body">
             <div class="prod-card__tag">Charcuterie · La Grigonnais · 44</div>
@@ -197,7 +181,7 @@
         <!-- Pascal & Gwenaëlle — Ferme de Grand Lieu -->
         <div class="prod-card">
           <div class="prod-card__photo">
-            <picture><source srcset="assets/photo-julien.webp" type="image/webp"><img src="assets/photo-julien.jpeg" alt="Pascal et Gwenaëlle — Ferme de Grand Lieu" class="prod-card__portrait"  loading="lazy" /></picture>
+            <picture><source srcset="assets/photo-julien.webp" type="image/webp"><img src="assets/photo-julien.jpeg" alt="Pascal et Gwenaëlle — Ferme de Grand Lieu" class="prod-card__portrait" style="object-position:50% 10%"  loading="lazy" /></picture>
           </div>
           <div class="prod-card__body">
             <div class="prod-card__tag">Fromage · Saint-Lumine-de-Coutais · 44</div>
@@ -209,7 +193,7 @@
         <!-- Stéphanie — Ferme de Belchamp -->
         <div class="prod-card">
           <div class="prod-card__photo">
-            <picture><source srcset="assets/photo-stephanie-antoine.webp" type="image/webp"><img src="assets/photo-stephanie-antoine.jpg" alt="Stéphanie & Antoine — Ferme de Belchamp" class="prod-card__portrait" style="object-position: center 20%;"  loading="lazy" /></picture>
+            <picture><source srcset="assets/photo-stephanie-antoine.webp" type="image/webp"><img src="assets/photo-stephanie-antoine.jpg" alt="Stéphanie & Antoine — Ferme de Belchamp" class="prod-card__portrait" style="object-position:50% 10%"  loading="lazy" /></picture>
           </div>
           <div class="prod-card__body">
             <div class="prod-card__tag">Fromage · Saffré · 44</div>
@@ -221,7 +205,7 @@
         <!-- Julien — Frémont Fromages, Rougé -->
         <div class="prod-card">
           <div class="prod-card__photo">
-            <picture><source srcset="assets/photo-pascal-gwenaelle.webp" type="image/webp"><img src="assets/photo-pascal-gwenaelle.jpg" alt="Julien Frémont" class="prod-card__portrait" style="object-position: center 15%;"  loading="lazy" /></picture>
+            <picture><source srcset="assets/photo-pascal-gwenaelle.webp" type="image/webp"><img src="assets/photo-pascal-gwenaelle.jpg" alt="Julien Frémont" class="prod-card__portrait" style="object-position:50% 6%"  loading="lazy" /></picture>
           </div>
           <div class="prod-card__body">
             <div class="prod-card__tag">Mozzarella & Camembert · Rougé · 44</div>
@@ -233,7 +217,7 @@
         <!-- Stéphane — Moulin du Don -->
         <div class="prod-card">
           <div class="prod-card__photo">
-            <picture><source srcset="assets/photo-stephane.webp" type="image/webp"><img src="assets/photo-stephane.jpg" alt="Stéphane Lavigne" class="prod-card__portrait"  loading="lazy" /></picture>
+            <picture><source srcset="assets/groupe-restaurant-portrait.webp" type="image/webp"><img src="assets/groupe-restaurant-portrait.webp" alt="Stéphane Lavigne" class="prod-card__portrait" style="object-position:50% 25%"  loading="lazy" /></picture>
           </div>
           <div class="prod-card__body">
             <div class="prod-card__tag">Farine & Œufs · Marsac-sur-Don · 44</div>
@@ -245,7 +229,7 @@
         <!-- Aurélien — Chevrerie de Beauregard -->
         <div class="prod-card">
           <div class="prod-card__photo">
-            <picture><source srcset="assets/photo-aurelien-melanie.webp" type="image/webp"><img src="assets/photo-aurelien-melanie.jpg" alt="Aurélien et Mélanie — Chevrerie de Beauregard" class="prod-card__portrait"  loading="lazy" /></picture>
+            <picture><source srcset="assets/groupe-restaurant-paysage.webp" type="image/webp"><img src="assets/groupe-restaurant-paysage.webp" alt="Aurélien et Mélanie — Chevrerie de Beauregard" class="prod-card__portrait" style="object-position:50% 20%"  loading="lazy" /></picture>
           </div>
           <div class="prod-card__body">
             <div class="prod-card__tag">Chèvre · Le May-sur-Èvre · 49</div>
@@ -257,7 +241,7 @@
         <!-- François — Ferme Abillard -->
         <div class="prod-card">
           <div class="prod-card__photo">
-            <picture><source srcset="assets/photo-francois.webp" type="image/webp"><img src="assets/photo-francois.jpg" alt="François Abillard" class="prod-card__portrait"  loading="lazy" /></picture>
+            <picture><source srcset="assets/groupe-restaurant-portrait.webp" type="image/webp"><img src="assets/groupe-restaurant-portrait.webp" alt="François Abillard" class="prod-card__portrait" style="object-position:50% 50%"  loading="lazy" /></picture>
           </div>
           <div class="prod-card__body">
             <div class="prod-card__tag">Légumes · Challans · 85</div>
@@ -269,7 +253,7 @@
         <!-- Fred — Domaine de l'Écu -->
         <div class="prod-card">
           <div class="prod-card__photo">
-            <picture><source srcset="assets/photo-fred.webp" type="image/webp"><img src="assets/photo-fred.jpg" alt="Fred Niger — Domaine de l'Écu" class="prod-card__portrait"  loading="lazy" /></picture>
+            <picture><source srcset="assets/photo-fred.webp" type="image/webp"><img src="assets/photo-fred.jpg" alt="Fred Niger — Domaine de l'Écu" class="prod-card__portrait" style="object-position:50% 8%"  loading="lazy" /></picture>
           </div>
           <div class="prod-card__body">
             <div class="prod-card__tag">Vins biodynamiques · Le Landreau · 44</div>
@@ -486,7 +470,7 @@
             </div>
           </div>
           <div class="formule-card formule-card--photo">
-            <picture><source srcset="assets/formule-hap-nobis.webp" type="image/webp"><img src="assets/formule-hap-nobis.jpg" alt="Bouteille de Nobis" class="formule-card__img" loading="lazy" /></picture>
+            <picture><source srcset="assets/formule-hap-pirouette-hour.webp" type="image/webp"><img src="assets/formule-hap-pirouette-hour.webp" alt="Hap'Pirouette Hour : pizzas, vins et verres" class="formule-card__img" loading="lazy" /></picture>
             <div class="formule-card__content">
               <div class="formule-card__header"><span class="formule-card__name">Hap'Pirouette Hour</span><span class="formule-card__price"></span></div>
               <p>Le soir de 18h à 19h · 2 pintes de bière Lager (50cl) + saucisson sec tranché ou pizzette à la Pirouette · ou 1 bouteille de Nobis (75cl) + saucisson ou pizzette</p>
@@ -622,14 +606,8 @@
 
       <div class="epicerie__grid">
         <div class="epicerie__photos">
-          <picture>
-            <source srcset="assets/epicerie-vitrine-fromages.webp" type="image/webp">
-            <img src="assets/epicerie-vitrine-fromages.jpg" alt="Vitrine fromages et charcuteries Pirouette" class="epicerie__photo epicerie__photo--main" loading="lazy" />
-          </picture>
-          <picture>
-            <source srcset="assets/epicerie-meuble-vins.webp" type="image/webp">
-            <img src="assets/epicerie-meuble-vins.jpg" alt="Sélection de vins et produits locaux Pirouette" class="epicerie__photo epicerie__photo--secondary" loading="lazy" />
-          </picture>
+          <img src="assets/epicerie-vitrine-fromages.webp" alt="Le meuble épicerie Pirouette" class="epicerie__photo ep-a" loading="lazy" style="object-fit:cover;object-position:center"><img src="assets/epicerie-carottes.webp" alt="Carottes de nos producteurs" class="epicerie__photo ep-b" loading="lazy" style="object-fit:cover;object-position:center"><img src="assets/epicerie-meule-fromage.webp" alt="Meule de fromage fermier" class="epicerie__photo ep-c" loading="lazy" style="object-fit:cover;object-position:center">
+          
         </div>
 
         <div class="epicerie__content">

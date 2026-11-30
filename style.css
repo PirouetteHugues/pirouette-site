@@ -188,8 +188,8 @@
   --noir:   #1A1A1A;
   --gris:   #6B6B6B;
   --beige:  #E8E0D0;
-  --font:        'Cormorant Garamond', Georgia, serif;
-  --font-titre:  'Piepie', 'Cormorant Garamond', Georgia, serif;
+  --font:        'Mazurquica', sans-serif;
+  --font-titre:  'Piepie', 'Mazurquica', sans-serif;
   --radius: 4px;
   --max-w:  1140px;
   --pad:    clamp(1.5rem, 5vw, 4rem);
@@ -475,7 +475,7 @@ img { max-width: 100%; display: block; }
 .prod-card__body { padding: 1rem 1.5rem 1.5rem; flex: 1; }
 .prod-card__tag  { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--rouge); margin-bottom: .5rem; font-weight: 700; }
 .prod-card__prenom { font-family: var(--font-titre); font-style: normal; font-weight: normal; color: rgba(255,255,255,.95); font-size: 1.2rem; display: block; margin-bottom: .2rem; }
-.prod-card__name { font-family: 'Mazurquica', Georgia, serif; font-size: 1rem; font-weight: normal; color: rgba(255,255,255,.75); margin-bottom: .6rem; line-height: 1.3; text-transform: uppercase; letter-spacing: .08em; }
+.prod-card__name { font-family: 'Mazurquica', sans-serif; font-size: 1rem; font-weight: normal; color: rgba(255,255,255,.75); margin-bottom: .6rem; line-height: 1.3; text-transform: uppercase; letter-spacing: .08em; }
 .prod-card__text { color: rgba(255,255,255,.65); font-size: .9rem; line-height: 1.7; font-weight: 600; }
 .producteurs__cta { text-align: center; }
 
@@ -863,3 +863,43 @@ img { max-width: 100%; display: block; }
 /* Widget réservation centré quand seul */
 .reserver__widgets { justify-content: center; }
 .widget-placeholder { max-width: 420px; }
+
+/* Couleurs du vrai logo — titres #B3191B (rouge logo), textes #22130E (baseline) ; Piepie = grands titres seulement */
+:root{--rouge:#B3191B;--rouge-tomate:#B3191B;--gris:#22130E}
+body,.concept__text,.section-sub,.carte__cat-intro,.carte__note,.pizza-card__ingr,.formule-card__name,.formule-card p,
+.nav__links a,.infos__value,.horaire,.horaire__service,.horaire__note,.horaire__aside,.pillar__label,
+.hero__sub,.hero__claim,.carte__cat-note,.epicerie p,.epicerie li,.evenements p,.section-header p,.carte__pdf-link{color:#22130E}
+.infos__value--link{color:#22130E;text-decoration-color:#B3191B}
+.btn--outline{color:#22130E;border-color:#22130E}.btn--outline:hover{background:#22130E;color:var(--creme)}
+.section-title,.carte__cat-title,.pizza-card__name,.pizza-card__price,.formule-card__price,.infos__label{color:#B3191B}
+.section-title--light{color:#fff}
+.pizza-card__name{font-family:'Mazurquica',sans-serif;font-weight:700}
+.prod-card__prenom{font-family:'Mazurquica',sans-serif}
+/* deux polices seulement ; Mazurquica : une seule graisse (Media) et une seule taille */
+/* resserrer les espaces entre blocs */
+.concept,.producteurs,.carte,.evenements,.infos,.reserver{padding-top:clamp(2rem,4vw,3.5rem)!important;padding-bottom:clamp(2rem,4vw,3.5rem)!important}
+.epicerie{padding:clamp(2rem,4vw,3.5rem) 0!important}
+.section-transition,.section-transition--rect{height:clamp(40px,5vw,70px)!important}
+.section-header{margin-bottom:1.25rem!important}
+.section-sub{margin-bottom:1.25rem!important}
+.section-title{margin-bottom:.5rem!important}
+.concept__text{margin-bottom:1.25rem!important}
+.carte__category{margin-bottom:2rem!important}
+.carte__cat-title{margin-bottom:1rem!important}
+.producteurs__grid{margin-bottom:1.5rem!important}
+.epicerie__grid{gap:2rem!important}
+.infos__grid{margin-bottom:1.5rem!important;gap:1.5rem!important}
+.hero{min-height:88vh!important}
+*,*::before,*::after{font-weight:400!important;font-style:normal!important}
+body :not(.section-title):not(.carte__cat-title){font-size:1.125rem!important}
+.pizza-card__name,.pizza-card__price,.prod-card__prenom{font-family:'Mazurquica',sans-serif!important}
+
+.film{position:relative;padding:0!important;background:var(--creme)}
+.film__track{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.film__track::-webkit-scrollbar{display:none}
+.film__i{flex:0 0 auto;height:clamp(380px,48vw,680px);scroll-snap-align:start;margin:0}
+.film__i img{height:100%;width:auto;display:block;max-width:none}
+.film__b{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:var(--creme);color:#B3191B;font-size:1.7rem;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.film__p{left:1rem}.film__n{right:1rem}
+@media(max-width:700px){.film__b{display:none}.film__i{height:min(112vw,520px)}}
+.epicerie__photos{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-rows:1fr 1fr;gap:.75rem!important;align-items:stretch}.epicerie__photos .epicerie__photo{width:100%!important;margin:0!important;max-height:none!important;min-height:0!important;object-fit:cover}.epicerie__photos .ep-a{grid-column:1;grid-row:1/3;aspect-ratio:2/3!important;height:auto!important;object-position:center!important}.epicerie__photos .ep-c{grid-column:2;grid-row:2;height:100%!important;aspect-ratio:auto!important;object-position:50% 62%!important}.epicerie__photos .ep-b{grid-column:2;grid-row:1;height:100%!important;aspect-ratio:auto!important;object-position:50% 45%!important}

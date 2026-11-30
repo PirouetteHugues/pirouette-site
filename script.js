@@ -30,8 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Patterns SANS logo — utilisés pour les transitions de section
   const ALL_PATTERNS = [
-    { src: 'assets/pattern-tomate.webp',          color: '#C41E1E' },
-    { src: 'assets/pattern-tomate-rouge.webp',    color: '#CC1B25' },
+    { src: 'assets/pattern-tomate-belle.webp',    color: '#CC1B25' },
     { src: 'assets/pattern-tomate-verte.webp',    color: '#4A7A00' },
     { src: 'assets/pattern-brocolis.webp',         color: '#2D7A1F' },
     { src: 'assets/pattern-potimarron.webp',       color: '#C85A10' },
@@ -259,3 +258,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 });
+
+(function(){var t=document.querySelector('.film__track');if(!t)return;function st(){var i=t.querySelector('.film__i');return i?i.getBoundingClientRect().width*0.9:300}
+document.querySelector('.film__n').onclick=function(){t.scrollBy({left:st(),behavior:'smooth'})};document.querySelector('.film__p').onclick=function(){t.scrollBy({left:-st(),behavior:'smooth'})}})();
