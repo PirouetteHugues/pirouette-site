@@ -997,4 +997,4 @@ body :not(.section-title):not(.carte__cat-title){font-size:1.4rem!important}
 @media (max-width:768px){.carte__intro{flex-direction:column;align-items:flex-start;gap:1.5rem}.carte__intro-photo{width:70%;flex:none}}
 
 /* HAP PIROUETTE HOUR : photo bières + saucisson, cadre plus haut */
-.formule-card--photo .formule-card__img[src*="formule-hap-biere"]{height:340px;object-position:50% 45%}
+.formule-card--photo .formule-card__img[src*="formule-hap-biere"]{height:340px;object-position:50% 50%}
