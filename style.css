@@ -903,3 +903,23 @@ body :not(.section-title):not(.carte__cat-title){font-size:1.125rem!important}
 .film__p{left:1rem}.film__n{right:1rem}
 @media(max-width:700px){.film__b{display:none}.film__i{height:min(112vw,520px)}}
 .epicerie__photos{display:grid!important;grid-template-columns:1fr 1fr!important;grid-template-rows:1fr 1fr;gap:.75rem!important;align-items:stretch}.epicerie__photos .epicerie__photo{width:100%!important;margin:0!important;max-height:none!important;min-height:0!important;object-fit:cover}.epicerie__photos .ep-a{grid-column:1;grid-row:1/3;aspect-ratio:2/3!important;height:auto!important;object-position:center!important}.epicerie__photos .ep-c{grid-column:2;grid-row:2;height:100%!important;aspect-ratio:auto!important;object-position:50% 62%!important}.epicerie__photos .ep-b{grid-column:2;grid-row:1;height:100%!important;aspect-ratio:auto!important;object-position:50% 45%!important}
+.evenements__photos{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin:0 auto 1.75rem;max-width:1100px}
+.evenements__photos img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:4px}
+@media(max-width:700px){.evenements__photos{grid-template-columns:1fr 1fr}}
+/* RESERVER FOND BLANC : section « À table. » sur fond blanc */
+.reserver{background:#fff!important}
+.reserver__pattern,.reserver__overlay{display:none!important}
+.reserver .section-title--light{color:#B3191B!important}
+.reserver .section-sub--light,.reserver__note{color:#22130E!important}
+.reserver__note a{color:#22130E!important}
+.reserver__tab{background:#fff!important;border-color:#B3191B!important;color:#B3191B!important}
+.reserver__tab:hover{background:#FFF1E1!important}
+.reserver__tab--active,.reserver__tab--active:hover{background:#B3191B!important;color:#fff!important;border-color:#B3191B!important}
+.reserver__iframe-wrap{box-shadow:0 2px 24px rgba(34,19,14,.12)!important;border:1px solid #eadfd3}
+/* VENEZ NOUS VOIR : photo */
+.infos__wrap{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:2rem;align-items:center;margin-bottom:1.5rem}
+.infos__wrap .infos__grid{margin-bottom:0!important;grid-template-columns:1fr 1fr}
+.infos__photo{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:50% 40%;border-radius:4px;display:block}
+@media(max-width:800px){.infos__wrap{grid-template-columns:1fr}.infos__photo{aspect-ratio:4/3;max-height:420px}.infos__wrap .infos__grid{grid-template-columns:1fr}}
+/* FORMULES NOMS ROUGES */
+.formule-card__name{color:#B3191B!important}
