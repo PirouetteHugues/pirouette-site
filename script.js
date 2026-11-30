@@ -90,6 +90,26 @@ document.addEventListener('DOMContentLoaded', () => {
     el.style.backgroundImage = `url('${nextPattern().src}')`;
   });
 
+  /* Patterns brocolis et choux : réduits pour que chaque motif soit entier et bien visible dans la bande */
+  function fitBands() {
+    document.querySelectorAll('[data-pattern], [data-pattern-fixed]').forEach(el => {
+      const bg = el.style.backgroundImage || '';
+      const h = el.clientHeight;
+      if (bg.includes('pattern-brocolis')) {
+        el.style.backgroundImage = "url('assets/pattern-brocolis-bande.webp')";
+        el.style.backgroundSize = 'auto 100%';
+        el.style.backgroundPosition = 'center';
+        el.style.backgroundRepeat = 'repeat-x';
+      } else if (bg.includes('pattern-chou')) {
+        el.style.backgroundSize = 'auto 100%';
+        el.style.backgroundPosition = 'center';
+        el.style.backgroundRepeat = 'repeat-x';
+      }
+    });
+  }
+  fitBands();
+  window.addEventListener('resize', fitBands);
+
 
   /* ----------------------------------------------------------
      2. CLAIM "La pizza qui remue les sens" — mot par mot
