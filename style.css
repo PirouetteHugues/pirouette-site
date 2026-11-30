@@ -998,3 +998,6 @@ body :not(.section-title):not(.carte__cat-title){font-size:1.4rem!important}
 
 /* HAP PIROUETTE HOUR : photo bières + saucisson, cadre plus haut */
 .formule-card--photo .formule-card__img[src*="formule-hap-biere"]{height:340px;object-position:50% 50%}
+
+/* O DU LOGO PIROUETTE a la place de l'etoile */
+.o-logo{height:.8em!important;width:auto;display:inline-block;vertical-align:-.04em;margin-left:.25em}
