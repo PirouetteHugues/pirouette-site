@@ -936,3 +936,18 @@ body,.concept,.producteurs,.carte,.epicerie,.evenements,.infos,.reserver,.film{b
 .prod-card,.footer{background:#22130E!important}
 /* GRILLE PRODUCTEURS : pas de case grise vide */
 .producteurs__grid{background:transparent!important;border:0!important;gap:2px!important}
+/* TEXTES CLAIRS BEIGE CHARTE + BOUTON A EMPORTER ROUGE CHARTE */
+.btn--nav,.btn--primary,.btn--secondary,.reserver__tab--active{color:#FFF1E1!important}
+.btn--secondary{background:#B3191B!important;border-color:#B3191B!important}
+.prod-card__prenom{color:#FFF1E1!important}
+.prod-card__name{color:rgba(255,241,225,.8)!important}
+.prod-card__text{color:rgba(255,241,225,.7)!important}
+.footer,.footer p{color:rgba(255,241,225,.75)!important}
+.footer__social-link{color:rgba(255,241,225,.7)!important}
+.footer__bottom a,.footer__bottom p{color:rgba(255,241,225,.55)!important}
+.ticker__track span{color:#FFF1E1!important}
+/* TEXTES DANS LES CARRES DE COULEUR = BEIGE CHARTE */
+.btn--nav{background:#B3191B!important}
+.btn--primary,.btn--nav{color:#FFF1E1!important}
+.reserver__tab:not(.reserver__tab--active){background:#FFF1E1!important;color:#B3191B!important}
+.badge--veg,.badge--vegan{background:#006400!important;color:#FFF1E1!important}
