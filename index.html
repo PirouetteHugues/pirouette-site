@@ -100,7 +100,8 @@
       <picture><source srcset="assets/logo-seul.webp" type="image/webp"><img src="assets/logo-seul.png" alt="Pirouette" /></picture>
     </a>
     <ul class="nav__links">
-      <li><a href="#carte">La carte</a></li>
+      <li><a href="#carte" class="nav__evt">La carte</a></li>
+      <li><a href="#salon-de-the" class="nav__evt">Salon de thé</a></li>
       <li><a href="#producteurs">Nos producteurs</a></li>
       <li><a href="#epicerie">Épicerie</a></li>
       <li><a href="#evenements" class="nav__evt">Événements</a></li>
@@ -141,7 +142,7 @@
   </section>
 
   <!-- LIEU — galerie photos restaurant -->
-  <section class="lieu film"><div class="film__track"><figure class="film__i"><img src="assets/bandeau-1.webp" alt="La façade et la terrasse"></figure><figure class="film__i"><img src="assets/bandeau-10.webp" alt="Vin rouge et saucisson sec tranché"></figure><figure class="film__i"><img src="assets/bandeau-3.webp" alt="La salle" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-4.webp" alt="Une table de pizzas" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-9.webp" alt="Profiteroles maison avec sauce chocolat chaude" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-5.webp" alt="Dégustation de pizza entre amis" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-6.webp" alt="La terrasse" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-7.webp" alt="Ce qui a du sens" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-8.webp" alt="La vitrine néon" loading="lazy"></figure></div><button class="film__b film__p" aria-label="Précédent">‹</button><button class="film__b film__n" aria-label="Suivant">›</button></section>
+  <section class="lieu film"><div class="film__track"><figure class="film__i"><img src="assets/bandeau-1.webp" alt="La façade et la terrasse"></figure><figure class="film__i"><img src="assets/bandeau-10.webp" alt="Vin rouge et saucisson sec tranché"></figure><figure class="film__i"><img src="assets/bandeau-3.webp" alt="La salle" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-4.webp" alt="Une table de pizzas" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-9.webp" alt="Profiteroles maison avec sauce chocolat chaude" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-11.webp" alt="Chaï latte à la cannelle sur une table en marbre" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-12.webp" alt="Iced matcha sur la terrasse" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-13.webp" alt="Café latte macchiato et chou au chocolat" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-5.webp" alt="Dégustation de pizza entre amis" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-6.webp" alt="La terrasse" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-7.webp" alt="Ce qui a du sens" loading="lazy"></figure><figure class="film__i"><img src="assets/bandeau-8.webp" alt="La vitrine néon" loading="lazy"></figure></div><button class="film__b film__p" aria-label="Précédent">‹</button><button class="film__b film__n" aria-label="Suivant">›</button></section>
 
   <!-- TRANSITION — bande pattern fixe -->
   <div class="section-transition section-transition--rect" data-pattern></div>
@@ -600,6 +601,39 @@
       </div>
 
       <p class="carte__note">Une allergie ? Une préférence ? Parlez-en à notre équipe, on s'adapte.<br>Tous nos produits sont biologiques et sourcés auprès de producteurs locaux.</p>
+    </div>
+  </section>
+
+
+  <!-- TRANSITION — bande pattern fixe -->
+  <div class="section-transition section-transition--rect" data-pattern></div>
+
+  <!-- SALON DE THÉ -->
+  <section class="carte" id="salon-de-the">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Une Pirouette sucrée<br><span style="white-space:nowrap;font-size:inherit!important">l'après-midi</span></h2>
+        <span class="carte__saison-badge">Salon de thé · du lundi au samedi · 14h – 19h</span>
+      </div>
+      <div class="carte__grid sdt__tiles">
+        <div class="pizza-card pizza-card--photo sdt__tile">
+          <picture><source srcset="assets/sdt-chai.webp" type="image/webp"><img src="assets/sdt-chai.jpg" alt="Chaï latte à la cannelle" class="pizza-card__img" loading="lazy" /></picture>
+          <div class="pizza-card__content"><h3 class="sdt__tile-title">Boissons chaudes</h3><p class="sdt__tile-txt">Café viennois, chaï latte, matcha latte, chocolat chaud…</p><span class="sdt__tile-price">dès 2,1€</span></div>
+        </div>
+        <div class="pizza-card pizza-card--photo sdt__tile">
+          <picture><source srcset="assets/sdt-iced-matcha.webp" type="image/webp"><img src="assets/sdt-iced-matcha.jpg" alt="Iced matcha" class="pizza-card__img" loading="lazy" /></picture>
+          <div class="pizza-card__content"><h3 class="sdt__tile-title">Boissons fraîches</h3><p class="sdt__tile-txt">Iced matcha, chaï frappé, iced latte, limonade…</p><span class="sdt__tile-price">dès 3,5€</span></div>
+        </div>
+        <div class="pizza-card pizza-card--photo sdt__tile">
+          <picture><source srcset="assets/sdt-gourmand2.webp" type="image/webp"><img src="assets/sdt-gourmand2.jpg" alt="Café gourmand" class="pizza-card__img" loading="lazy" /></picture>
+          <div class="pizza-card__content"><h3 class="sdt__tile-title">Desserts</h3><p class="sdt__tile-txt">Choux pâtissiers, bar à profiteroles, tiramisu, glaces fermières…</p><span class="sdt__tile-price">dès 2,5€</span></div>
+        </div>
+        <div class="pizza-card pizza-card--photo sdt__tile">
+          <picture><source srcset="assets/sdt-formule.webp" type="image/webp"><img src="assets/sdt-formule.jpg" alt="Formule gourmande du salon de thé" class="pizza-card__img" loading="lazy" /></picture>
+          <div class="pizza-card__content"><h3 class="sdt__tile-title">Formules</h3><p class="sdt__tile-txt">2 choux + 1 boisson, 2 boules de glace + 1 boisson…</p><span class="sdt__tile-price">dès 6,90€</span></div>
+        </div>
+      </div>
+      <p class="sdt__cta"><a href="assets/carte-salon-de-the.pdf" target="_blank" rel="noopener" class="sdt__btn">Voir la carte du salon de thé</a></p>
     </div>
   </section>
 
