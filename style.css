@@ -923,6 +923,7 @@ body :not(.section-title):not(.carte__cat-title){font-size:1.125rem!important}
 @media(max-width:800px){.infos__wrap{grid-template-columns:1fr}.infos__photo{aspect-ratio:4/3;max-height:420px}.infos__wrap .infos__grid{grid-template-columns:1fr}}
 /* FORMULES NOMS ROUGES */
 .formule-card__name{color:#B3191B!important}
+.formule-card__img[src*="formule-hap-biere"]{object-position:50% 50%}
 /* BEIGE PIROUETTE UNIQUE (charte Belle #FFF1E1) */
 :root{--creme:#FFF1E1;--beige:#FFF1E1;--sable:#FFF1E1}
 body,.concept,.producteurs,.carte,.epicerie,.evenements,.infos,.reserver,.film{background:#FFF1E1!important}
@@ -949,5 +950,26 @@ body,.concept,.producteurs,.carte,.epicerie,.evenements,.infos,.reserver,.film{b
 /* TEXTES DANS LES CARRES DE COULEUR = BEIGE CHARTE */
 .btn--nav{background:#B3191B!important}
 .btn--primary,.btn--nav{color:#FFF1E1!important}
+.badge--veg{background:#2E7D32!important;color:#FFF1E1!important}
+.badge--vegan{background:#00695C!important;color:#FFF1E1!important}
 .reserver__tab:not(.reserver__tab--active){background:#FFF1E1!important;color:#B3191B!important}
+.badge--veg{background:#4A7A00!important}
 .badge--veg,.badge--vegan{background:#006400!important;color:#FFF1E1!important}
+/* PICTOS BELLE (decoupes des patterns avec ombre) */
+.picto{height:2.2em;width:auto;vertical-align:middle;margin-right:.35em;display:inline-block}
+.ticker__track span{display:inline-flex;align-items:center}
+.epicerie__cat-icon .picto{height:3.2rem;margin:0}
+.epicerie__cat-icon{width:4rem!important}
+/* PICTOS ROND ROUGE (style B) */
+.picto{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;background:#B3191B;flex-shrink:0;vertical-align:middle;margin-right:.5rem}
+.picto svg{width:62%;height:62%}
+.ticker .picto{background:#FFF1E1}
+.ticker .picto svg{stroke:#B3191B}
+.epicerie__cat-icon{width:3.2rem!important;margin-right:.25rem}
+.epicerie__cat-icon .picto{width:3rem;height:3rem;margin:0}
+.picto{font-style:normal}
+
+.carte__saison-badge,.carte__emporter-banner,.carte__pdf-link{display:inline-flex;align-items:center;gap:.5rem}
+.carte__saison-badge .picto,.carte__emporter-banner .picto,.carte__pdf-link .picto{width:1.7rem;height:1.7rem;margin:0}
+.carte__emporter-banner:hover .picto{background:#FFF1E1}
+.carte__emporter-banner:hover .picto svg{stroke:#B3191B}

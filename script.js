@@ -191,14 +191,14 @@ document.addEventListener('DOMContentLoaded', () => {
     ticker.innerHTML = `
       <div class="ticker__track">
         ${Array(3).fill(`
-          <span>🍅 Tomate</span>
-          <span>🥦 Brocolis</span>
-          <span>🎃 Potimarron</span>
-          <span>🧀 Fromage</span>
-          <span>🥩 Coppa</span>
-          <span>🌿 Bio & local</span>
-          <span>📍 100 km</span>
-          <span>🍕 La pizza qui remue les sens</span>
+          <span><i class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF1E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="6.5"/><path d="M12 7.5c-1-2-3-2.5-4.5-2 1 2 2.5 2.5 4.5 2zM12 7.5c1-2 3-2.5 4.5-2-1 2-2.5 2.5-4.5 2z"/></svg></i> Tomate</span>
+          <span><i class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF1E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19c3-4 6-7 10-9"/></svg></i> Brocolis</span>
+          <span><i class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF1E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="6.5"/><path d="M12 7.5c-1-2-3-2.5-4.5-2 1 2 2.5 2.5 4.5 2zM12 7.5c1-2 3-2.5 4.5-2-1 2-2.5 2.5-4.5 2z"/></svg></i> Potimarron</span>
+          <span><i class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF1E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l18-7v8H3z"/><circle cx="9" cy="16" r="1"/><circle cx="14.5" cy="15" r="1.2"/><circle cx="17.5" cy="13.2" r=".7"/></svg></i> Fromage</span>
+          <span><i class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF1E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V8"/><path d="M12 8c-2.5-.5-3.5-2.5-3.5-4.5 2.5.5 3.5 2.5 3.5 4.5zM12 8c2.5-.5 3.5-2.5 3.5-4.5-2.5.5-3.5 2.5-3.5 4.5zM12 13c-2.5-.5-3.5-2.5-3.5-4.5 2.5.5 3.5 2.5 3.5 4.5zM12 13c2.5-.5 3.5-2.5 3.5-4.5-2.5.5-3.5 2.5-3.5 4.5zM12 18c-2.5-.5-3.5-2.5-3.5-4.5 2.5.5 3.5 2.5 3.5 4.5zM12 18c2.5-.5 3.5-2.5 3.5-4.5-2.5.5-3.5 2.5-3.5 4.5z"/></svg></i> Coppa</span>
+          <span><i class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF1E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19c3-4 6-7 10-9"/></svg></i> Bio & local</span>
+          <span><i class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF1E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.5-6-10a6 6 0 0 1 12 0c0 4.5-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg></i> 100 km</span>
+          <span><i class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="#FFF1E1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7c6-3 12-3 18 0l-9 14z"/><path d="M5.5 9.5c4-1.8 9-1.8 13 0"/><circle cx="11" cy="12" r="1"/><circle cx="14" cy="10.8" r=".9"/><circle cx="12" cy="15.5" r=".9"/></svg></i> La pizza qui remue les sens</span>
         `).join('')}
       </div>`;
     carteSection.parentNode.insertBefore(ticker, carteSection);
