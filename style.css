@@ -973,3 +973,16 @@ body,.concept,.producteurs,.carte,.epicerie,.evenements,.infos,.reserver,.film{b
 .carte__saison-badge .picto,.carte__emporter-banner .picto,.carte__pdf-link .picto{width:1.7rem;height:1.7rem;margin:0}
 .carte__emporter-banner:hover .picto{background:#FFF1E1}
 .carte__emporter-banner:hover .picto svg{stroke:#B3191B}
+/* TEXTES PLUS GRANDS + ONGLET EVENEMENTS */
+body :not(.section-title):not(.carte__cat-title){font-size:1.4rem!important}
+.nav__links,.nav__links a{font-size:1.02rem!important}
+.nav__links{gap:1.6rem}
+.btn,.btn--nav{font-size:1.05rem!important}
+.ticker__track span{font-size:1.15rem!important}
+.badge,.prod-card__tag,.infos__label{font-size:.95rem!important}
+.nav__links .nav__evt{background:#B3191B;color:#FFF1E1!important;padding:.35rem .9rem;border-radius:20px}
+.nav__links a,.btn--nav{white-space:nowrap}
+@media (max-width:1180px){.nav__links{gap:.9rem}.nav__links,.nav__links a{font-size:.88rem!important}.btn--nav{font-size:.9rem!important;padding:.5rem .9rem}}
+@media (max-width:768px){.btn--nav{font-size:.8rem!important;padding:.45rem .8rem}.nav__links .nav__evt{display:inline-block}}
+@media (max-width:480px){body :not(.section-title):not(.carte__cat-title){font-size:1.2rem!important}.hero__sub{font-size:1.2rem!important}}
+@media (max-width:480px){.nav{gap:.6rem!important;padding-left:1rem!important;padding-right:1rem!important}.nav__logo img{max-width:120px}.btn--nav{font-size:.72rem!important;padding:.45rem .6rem!important}}
